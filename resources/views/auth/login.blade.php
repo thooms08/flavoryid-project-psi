@@ -93,7 +93,7 @@
                         <div class="flex flex-col gap-1">
                             <div class="flex items-center gap-2">
                                 <span class="text-[10px] font-bold text-slate-500 uppercase w-16">Username</span>
-                                <code class="text-xs font-black text-orange-700 bg-white border border-orange-200 px-2 py-0.5 rounded-lg">contoh-kasir</code>
+                                <code class="text-xs font-black text-orange-700 bg-white border border-orange-200 px-2 py-0.5 rounded-lg">kasir-flavory</code>
                             </div>
                             <div class="flex items-center gap-2">
                                 <span class="text-[10px] font-bold text-slate-500 uppercase w-16">Password</span>
@@ -175,7 +175,7 @@
     @if($demoMode ?? false)
         const uEl = document.getElementById('inputUsername');
         const pEl = document.getElementById('inputPassword');
-        if (uEl) uEl.value = 'contoh-kasir';
+        if (uEl) uEl.value = 'kasir-flavory';
         if (pEl) pEl.value = 'password123';
     @endif
 })();

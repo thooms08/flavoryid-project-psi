@@ -102,7 +102,7 @@
             <i class="bi bi-arrow-right" style="color:rgba(255,255,255,0.7); font-size:1rem;"></i>
         </a>
 
-        {{-- Pilihan 2: Login demo --}}
+        {{-- Pilihan 2: Demo Kasir --}}
         <a href="{{ route('demo.login', substr(hash('sha256', config('app.key') . 'demo-access'), 0, 16)) }}"
            style="
                display:flex; align-items:center; gap:14px;
@@ -114,13 +114,43 @@
            onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 8px 22px rgba(255,106,0,0.12)'; this.style.borderColor='rgba(255,106,0,0.45)';"
            onmouseout="this.style.transform=''; this.style.boxShadow='0 4px 14px rgba(0,0,0,0.05)'; this.style.borderColor='rgba(255,106,0,0.2)';">
             <div style="width:40px; height:40px; border-radius:10px; background:#fff4ec; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-                <i class="bi bi-play-circle-fill" style="color:#ff6a00; font-size:1.1rem;"></i>
+                <i class="bi bi-shop" style="color:#ff6a00; font-size:1.1rem;"></i>
             </div>
             <div style="flex:1;">
-                <div style="font-size:0.9rem; font-weight:800; color:#1e293b; margin-bottom:2px;">Coba Akun Demo Gratis</div>
-                <div style="font-size:0.73rem; color:#64748b;">Login otomatis ke akun demo, tanpa perlu daftar</div>
+                <div style="font-size:0.9rem; font-weight:800; color:#1e293b; margin-bottom:2px;">Demo sebagai Kasir</div>
+                <div style="font-size:0.73rem; color:#64748b;">
+                    <code style="background:#fff4ec; color:#ff6a00; border-radius:5px; padding:1px 6px; font-weight:700;">kasir-flavory</code>
+                    &nbsp;/&nbsp;
+                    <code style="background:#fff4ec; color:#ff6a00; border-radius:5px; padding:1px 6px; font-weight:700;">password123</code>
+                </div>
             </div>
             <i class="bi bi-arrow-right" style="color:#ff6a00; font-size:1rem;"></i>
+        </a>
+
+        {{-- Pilihan 3: Demo Owner --}}
+        <a href="{{ route('owner.login') }}"
+           onclick="setTimeout(()=>{ document.getElementById('modalCobaGratis').close() }, 80);"
+           style="
+               display:flex; align-items:center; gap:14px;
+               padding:16px 18px; border-radius:16px;
+               background: #fff; border: 1.5px solid rgba(99,102,241,0.2);
+               box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+               text-decoration:none; transition: transform .2s, box-shadow .2s, border-color .2s;
+           "
+           onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 8px 22px rgba(99,102,241,0.12)'; this.style.borderColor='rgba(99,102,241,0.45)';"
+           onmouseout="this.style.transform=''; this.style.boxShadow='0 4px 14px rgba(0,0,0,0.05)'; this.style.borderColor='rgba(99,102,241,0.2)';">
+            <div style="width:40px; height:40px; border-radius:10px; background:#ede9fe; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
+                <i class="bi bi-person-badge-fill" style="color:#6366f1; font-size:1.1rem;"></i>
+            </div>
+            <div style="flex:1;">
+                <div style="font-size:0.9rem; font-weight:800; color:#1e293b; margin-bottom:2px;">Demo sebagai Owner</div>
+                <div style="font-size:0.73rem; color:#64748b;">
+                    <code style="background:#ede9fe; color:#6366f1; border-radius:5px; padding:1px 6px; font-weight:700;">owner-flavory</code>
+                    &nbsp;/&nbsp;
+                    <code style="background:#ede9fe; color:#6366f1; border-radius:5px; padding:1px 6px; font-weight:700;">password123</code>
+                </div>
+            </div>
+            <i class="bi bi-arrow-right" style="color:#6366f1; font-size:1rem;"></i>
         </a>
 
         {{-- Divider --}}
@@ -130,7 +160,7 @@
             <div style="flex:1; height:1px; background: rgba(0,0,0,0.07);"></div>
         </div>
 
-        {{-- Pilihan 3: Login owner --}}
+        {{-- Pilihan 4: Login owner (akun sendiri) --}}
         <a href="{{ route('owner.login') }}"
            style="
                display:flex; align-items:center; gap:14px;
@@ -142,10 +172,10 @@
            onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 8px 22px rgba(100,116,139,0.14)'; this.style.borderColor='rgba(100,116,139,0.45)';"
            onmouseout="this.style.transform=''; this.style.boxShadow='0 4px 14px rgba(0,0,0,0.04)'; this.style.borderColor='rgba(100,116,139,0.2)';">
             <div style="width:40px; height:40px; border-radius:10px; background:#f1f5f9; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-                <i class="bi bi-person-badge-fill" style="color:#475569; font-size:1.1rem;"></i>
+                <i class="bi bi-box-arrow-in-right" style="color:#475569; font-size:1.1rem;"></i>
             </div>
             <div style="flex:1;">
-                <div style="font-size:0.9rem; font-weight:800; color:#1e293b; margin-bottom:2px;">Log-In sebagai Manager / Owner</div>
+                <div style="font-size:0.9rem; font-weight:800; color:#1e293b; margin-bottom:2px;">Masuk dengan Akun Sendiri</div>
                 <div style="font-size:0.73rem; color:#64748b;">Akses dasbor laporan & manajemen bisnis</div>
             </div>
             <i class="bi bi-arrow-right" style="color:#475569; font-size:1rem;"></i>
