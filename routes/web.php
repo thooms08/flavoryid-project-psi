@@ -24,6 +24,7 @@ Route::get('/splash', function () {
 
 Route::get('/register', [RegisterController::class, 'showRegister'])->name('register');
 Route::post('/register', [RegisterController::class, 'register']);
+Route::view('/akun', 'akun')->name('akun.demo');
 Route::get('/waiting-payment/{invoice}/{partner_uuid}', [RegisterController::class, 'showWaitingPayment'])->name('waiting.payment');
 
 Route::get('/kebijakan-privasi', [PublicController::class, 'kebijakanPrivasi'])->name('kebijakan.privasi');
